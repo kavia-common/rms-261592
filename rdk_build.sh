@@ -53,7 +53,7 @@ export RDK_DIR=$BUILDS_DIR
 export PLATFORM_SDK=${RDK_TOOLCHAIN_PATH}
 export ENABLE_RDKC_LOGGER_SUPPORT=true
 export PLATFORM_SYMBOL_PATH=$RDK_PROJECT_ROOT_PATH/sdk/fsroot/syms
-export PLATFORM_BREAKPAD_BINARY=${RDK_PROJECT_ROOT_PATH}/utility/prebuilts/breakpad-prebuilts/x86/dump_syms
+export PLATFORM_BREAKPAD_BINARY=${RDK_PROJECT_ROOT_PATH}/build/components/amba/opensource/prebuilts/breakpad-prebuilts/x86/dump_syms
 
 # default component name
 export RDK_COMPONENT_NAME=${RDK_COMPONENT_NAME-`basename $RDK_SOURCE_PATH`}
